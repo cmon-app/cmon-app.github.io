@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>C'MON 커몬 — 빈자리 하나, 바로 채워 드릴게요</title>
+<meta name="description" content="혼자여도, 파티가 한 명 모자라도 괜찮아요. 티어 맞춰 매칭하고 디스코드 음성방까지 자동으로 만들어 주는 게임 친구 매칭 앱." />
+<link rel="icon" href="logo.png" />
+<style>
+  :root { --bg:#0e0f14; --panel:#171922; --line:#272a36; --text:#eef0f6; --muted:#9aa0b4; --a1:#7c5cff; --a2:#22d3ee; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(1200px 600px at 80% -10%, rgba(124,92,255,.18), transparent 60%), var(--bg);
+         color: var(--text); font-family: "Pretendard", "Noto Sans KR", system-ui, sans-serif; line-height: 1.6; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  header img { height: 40px; }
+  header nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  header nav a:hover { color: var(--text); }
+  .hero { padding: 80px 0 60px; }
+  .badge { display: inline-block; padding: 6px 14px; border: 1px solid rgba(34,211,238,.4); border-radius: 999px;
+           color: var(--a2); font-size: 14px; background: rgba(34,211,238,.08); }
+  h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.2; margin: 20px 0 18px; letter-spacing: -1px; }
+  .hero p { color: var(--muted); font-size: 18px; max-width: 560px; }
+  .cta { display: inline-block; margin-top: 30px; padding: 14px 26px; border-radius: 12px; text-decoration: none; font-weight: 700;
+         background: linear-gradient(135deg, var(--a1), #5b8cff); color: #fff; }
+  .soon { margin-left: 12px; color: var(--muted); font-size: 14px; }
+  .games { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px; }
+  .g { width: 76px; height: 76px; border-radius: 16px; display: grid; place-items: center; font-weight: 900; font-size: 18px;
+       background: color-mix(in srgb, var(--c) 14%, #171922); color: var(--c); }
+  section { padding: 50px 0; }
+  h2 { font-size: 26px; margin-bottom: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .card b { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+            background: var(--a1); color: #fff; font-size: 14px; margin-bottom: 12px; }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 36px 0 50px; color: var(--muted); font-size: 13px; }
+  footer .links a { margin-right: 18px; color: var(--text); }
+  footer .legal { margin-top: 18px; font-size: 12px; opacity: .8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo-wide.png" alt="C'MON 커몬" />
+    <nav>
+      <a href="#how">이용 방법</a>
+      <a href="https://docs.google.com/document/d/e/2PACX-1vTesrt1eplEp8_0UYbMqPLmaz1plfXlR-fILRgePaJrYlcbzZLTuyO6LAvM4WsREfPMXWsXcZuJ_9wB/pub" target="_blank">개인정보 처리방침</a>
+      <a href="https://discord.gg/CZRfjjWKr" target="_blank">고객센터</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="badge">게임 친구 매칭</span>
+    <h1>빈자리 하나,<br />바로 채워 드릴게요</h1>
+    <p>혼자여도, 파티가 한 명 모자라도 괜찮아요. 티어 맞춰 매칭하고 디스코드 음성방까지 자동으로 만들어 줘요.</p>
+    <a class="cta" href="https://discord.gg/CZRfjjWKr" target="_blank">디스코드에서 소식 받기</a>
+    <span class="soon">Windows 앱 · 출시 준비 중</span>
+    <div class="games">
+      <div class="g" style="--c:#7cc4ff">LoL</div>
+      <div class="g" style="--c:#c084fc">TFT</div>
+      <div class="g" style="--c:#f87171">VAL</div>
+      <div class="g" style="--c:#fb923c">OW</div>
+      <div class="g" style="--c:#f5c451">PUBG</div>
+    </div>
+  </div>
+
+  <section id="how">
+    <h2>이렇게 써요</h2>
+    <div class="grid">
+      <div class="card"><b>1</b><h3>게임 고르기</h3><p>디스코드로 로그인하고 같이 할 게임과 모드를 골라요.</p></div>
+      <div class="card"><b>2</b><h3>티어 확인</h3><p>닉네임을 입력하면 내 티어를 확인해서 비슷한 실력끼리 맞춰 줘요.</p></div>
+      <div class="card"><b>3</b><h3>매칭</h3><p>솔로든 파티든, 빈자리에 맞는 사람을 찾아 한 팀으로 묶어 줘요.</p></div>
+      <div class="card"><b>4</b><h3>음성방 입장</h3><p>매칭된 사람만 들어갈 수 있는 디스코드 음성방이 자동으로 열려요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>안심하고 쓰세요</h2>
+    <div class="grid">
+      <div class="card"><h3>필요한 정보만</h3><p>닉네임과 티어는 매칭할 때만 서버 메모리에 두고, 로그아웃하면 지워요.</p></div>
+      <div class="card"><h3>차단 기능</h3><p>다시 만나고 싶지 않은 사람은 차단하면 다시 매칭되지 않아요.</p></div>
+      <div class="card"><h3>무료</h3><p>베팅이나 게임에 영향을 주는 기능 없이, 같이 할 사람만 찾아 줘요.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="https://docs.google.com/document/d/e/2PACX-1vTesrt1eplEp8_0UYbMqPLmaz1plfXlR-fILRgePaJrYlcbzZLTuyO6LAvM4WsREfPMXWsXcZuJ_9wB/pub" target="_blank">개인정보 처리방침</a>
+      <a href="https://discord.gg/CZRfjjWKr" target="_blank">고객센터 디스코드</a>
+      <a href="mailto:guest070410@gmail.com">guest070410@gmail.com</a>
+    </div>
+    <p class="legal">만 14세 이상 이용할 수 있어요. © 2026 C'MON 커몬</p>
+    <p class="legal">C'MON isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </footer>
+</div>
+</body>
+</html>
