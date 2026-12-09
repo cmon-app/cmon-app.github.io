@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>이용약관 — C'MON 커몬</title>
+<link rel="icon" href="logo_1.png" />
+<style>
+:root{--bg:#0e0f14;--panel:#171922;--panel2:#1d2030;--line:#272a36;--text:#eef0f6;--muted:#9aa0b4;--a1:#7c5cff;--a2:#22d3ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(124,92,255,.16),transparent 60%),var(--bg);color:var(--text);
+font-family:"Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.75;word-break:keep-all}
+a{color:var(--a2)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+header img{height:34px;display:block}
+header nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+header nav a:hover,header nav a.on{color:var(--text)}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.25;letter-spacing:-.5px;margin:40px 0 12px}
+.meta{color:var(--muted);font-size:15px}
+.meta a{color:var(--a2);text-decoration:none;font-weight:600}
+.meta a:hover{text-decoration:underline}
+.meta span{margin:0 8px;opacity:.5}
+.summary{margin:28px 0 8px;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.summary>summary{display:flex;align-items:center;gap:16px;padding:20px 22px;cursor:pointer;list-style:none;font-size:18px;font-weight:700}
+.summary>summary::-webkit-details-marker{display:none}
+.spark{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:24px;
+background:linear-gradient(135deg,rgba(124,92,255,.35),rgba(34,211,238,.25))}
+.chev{margin-left:auto;width:12px;height:12px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:.2s}
+details[open]>summary .chev{transform:rotate(225deg)}
+.summary ul{padding:0 26px 22px 46px;color:var(--text)}
+.summary li{margin:8px 0}
+.intro{margin:26px 0}
+.intro p{color:#cfd3df;font-size:16.5px;margin-bottom:16px}
+.tools{display:flex;justify-content:space-between;align-items:center;margin:30px 0 12px}
+.tools h2{font-size:20px}
+.tools button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.tools button:hover{color:var(--text);border-color:var(--muted)}
+.list{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
+.item{border-top:1px solid var(--line)}
+.item:first-child{border-top:none}
+.item>summary{display:flex;align-items:center;gap:14px;padding:20px 22px;cursor:pointer;list-style:none;font-size:17px;font-weight:600}
+.item>summary::-webkit-details-marker{display:none}
+.item>summary:hover{background:var(--panel2)}
+.item .chev{transform:rotate(-45deg)}
+.item[open]>summary .chev{transform:rotate(45deg)}
+.body{padding:2px 24px 22px;color:#cfd3df;font-size:15.5px}
+.body p{margin-bottom:12px}
+.body ol,.body ul{padding-left:22px;margin-bottom:12px}
+.body li{margin:6px 0}
+.body li ul{margin:6px 0 0}
+.body b{color:var(--text)}
+.en{font-size:13.5px;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0 12px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:30px 0 50px;color:var(--muted);font-size:13px}
+footer a{color:var(--text);margin-right:16px;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer p{margin-top:14px}
+@media print{
+ body{background:#fff;color:#000}
+ header nav,.tools button,.chev{display:none}
+ .summary,.list{border:1px solid #ccc;background:#fff}
+ .intro p,.body,.summary ul,.meta{color:#000}
+ .en{background:#f5f5f5;color:#333}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="index.html"><img src="logo-wide_2.png" alt="C'MON 커몬" /></a>
+  <nav><a href="terms.html" class="on">이용약관</a><a href="privacy.html">개인정보처리방침</a></nav>
+</header>
+
+<h1>이용약관</h1>
+<div class="meta">정식 출시일부터 적용<span>|</span><a href="#" onclick="window.print();return false">인쇄용 버전 보기</a></div>
+
+<details class="summary" open>
+  <summary><span class="spark">✨</span>핵심 요약<span class="chev"></span></summary>
+  <ul><li>C'MON 커몬은 <b>무료</b>예요. 앱 안에 광고가 나올 수 있어요.</li><li><b>만 14세 이상</b>이고 디스코드 계정이 있으면 누구나 쓸 수 있어요.</li><li>욕설, 사칭, 매칭 방해, 동의 없는 녹음은 <b>경고부터 영구 정지까지</b> 제재를 받을 수 있어요.</li><li>함께한 사람을 차단하면 다시 같은 방에 잡히지 않아요.</li><li>C'MON은 디스코드나 게임사와 <b>제휴한 서비스가 아니에요.</b></li><li>궁금한 점이나 이의는 디스코드 1:1 문의로 알려 주세요.</li></ul>
+</details>
+
+<div class="intro"><p>C'MON 커몬은 혼자여도, 파티가 한 명 모자라도 같이 게임할 사람을 찾아 주고 디스코드 음성방까지 만들어 주는 서비스입니다.</p><p>모두가 즐겁게 게임할 수 있도록, 서비스를 쓸 때 지켜야 할 약속과 운영자와 이용자의 권리·의무를 이 약관에 정리했습니다. 처음 가입할 때 동의한 내용이며, 아래에서 언제든 다시 확인할 수 있습니다.</p></div>
+
+<div class="tools"><h2>전문 보기</h2><button id="toggle-all">모두 펼치기</button></div>
+<div class="list"><details class="item" id="s1"><summary>제1조 목적<span class="chev"></span></summary><div class="body"><p>이 약관은 변현진(이하 "운영자")이 제공하는 게임 친구 매칭 서비스 C'MON 커몬(이하 "서비스")의 이용 조건과 절차, 운영자와 이용자의 권리와 의무를 정합니다.</p></div></details><details class="item" id="s2"><summary>제2조 정의<span class="chev"></span></summary><div class="body"><ol><li>"서비스"란 C'MON 앱, 디스코드 매칭 봇, 관련 웹페이지를 통해 제공하는 게임 파티 매칭과 음성방 자동 생성 기능을 말합니다.</li><li>"이용자"란 이 약관에 동의하고 디스코드 계정으로 로그인해 서비스를 이용하는 사람을 말합니다.</li><li>"매칭 방"이란 매칭된 이용자를 위해 서비스가 디스코드 서버에 자동으로 만드는 비공개 음성 채널을 말합니다.</li><li>"파티"란 함께 매칭을 받으려고 이용자끼리 미리 모인 그룹을 말합니다.</li></ol></div></details><details class="item" id="s3"><summary>제3조 약관의 게시와 변경<span class="chev"></span></summary><div class="body"><ol><li>운영자는 이 약관을 앱과 서비스 웹사이트에 게시합니다.</li><li>운영자는 관련 법령을 위반하지 않는 범위에서 약관을 변경할 수 있습니다. 변경할 때는 시행일 7일 전부터 앱 공지로 알리고, 이용자에게 불리한 변경은 30일 전부터 알립니다.</li><li>변경된 약관에 동의하지 않는 이용자는 이용을 중단할 수 있습니다. 시행일 이후에도 계속 이용하면 변경에 동의한 것으로 봅니다.</li></ol></div></details><details class="item" id="s4"><summary>제4조 이용 자격<span class="chev"></span></summary><div class="body"><ol><li>서비스는 만 14세 이상만 이용할 수 있습니다.</li><li>이용자는 디스코드 계정이 있어야 하며, 디스코드 이용약관을 지켜야 합니다.</li><li>이용자가 만 14세 미만으로 확인되면 운영자는 이용을 제한하고, 그 이용자의 정보를 지체 없이 파기합니다.</li></ol></div></details><details class="item" id="s5"><summary>제5조 서비스 내용<span class="chev"></span></summary><div class="body"><p>운영자는 다음 기능을 제공합니다.</p><ol><li>게임, 모드, 티어, 포지션 조건에 따른 이용자 매칭</li><li>매칭된 이용자를 위한 디스코드 비공개 음성방 자동 생성과 자동 삭제</li><li>파티 만들기와 초대 코드, 초대 링크</li><li>게임 계정 티어 조회와 직접 선택</li><li>함께한 이용자 차단, 1:1 문의</li></ol></div></details><details class="item" id="s6"><summary>제6조 이용료<span class="chev"></span></summary><div class="body"><p>서비스는 무료입니다. 운영자는 앱 안에 광고를 표시할 수 있습니다. 유료 기능을 도입할 때는 제3조에 따라 미리 알립니다.</p></div></details><details class="item" id="s7"><summary>제7조 서비스의 변경과 중단<span class="chev"></span></summary><div class="body"><ol><li>운영자는 점검, 설비 장애, 외부 서비스(디스코드, 게임사 API)의 변경이나 중단 같은 사유로 서비스의 전부 또는 일부를 일시 중단할 수 있습니다.</li><li>운영자는 운영상 필요에 따라 서비스를 변경하거나 종료할 수 있으며, 종료할 때는 30일 전부터 앱과 웹사이트에 알립니다.</li><li>게임사가 API 이용 승인을 철회하는 등 미리 알릴 수 없는 사유가 있으면 사후에 알릴 수 있습니다.</li></ol></div></details><details class="item" id="s8"><summary>제8조 금지 행위<span class="chev"></span></summary><div class="body"><p>이용자는 다음 행위를 해서는 안 됩니다.</p><ol><li>욕설, 혐오 표현, 성희롱, 위협처럼 다른 이용자에게 불쾌감이나 피해를 주는 행위</li><li>다른 사람의 디스코드·게임 계정을 도용하거나 다른 사람을 사칭하는 행위</li><li>티어를 거짓으로 고르는 등 매칭을 고의로 방해하는 행위</li><li>계정 거래, 대리 게임, 불법 프로그램 홍보처럼 게임사 약관을 어기는 목적으로 서비스를 이용하는 행위</li><li>매칭 방에서 다른 이용자의 동의 없이 대화를 녹음·녹화하거나, 다른 이용자의 개인정보를 모으거나 공개하는 행위</li><li>광고, 홍보, 도박처럼 서비스 목적과 다른 영리 활동</li><li>서버나 봇에 지나치게 많은 요청을 보내거나 비정상적인 방법으로 접근하는 행위</li><li>그 밖에 관련 법령을 어기는 행위</li></ol></div></details><details class="item" id="s9"><summary>제9조 제재<span class="chev"></span></summary><div class="body"><ol><li>이용자가 제8조를 위반하면 운영자는 경고, 기간을 정한 이용 정지, 영구 이용 정지 중 하나를 할 수 있습니다.</li><li>운영자는 위반의 정도와 반복 여부를 고려해 제재 수준을 정합니다. 범죄가 의심되면 관련 법령에 따라 수사기관에 협조할 수 있습니다.</li><li>제재에 이의가 있는 이용자는 1:1 문의로 이의를 제기할 수 있으며, 운영자는 검토한 결과를 알려 드립니다.</li></ol></div></details><details class="item" id="s10"><summary>제10조 차단과 신고<span class="chev"></span></summary><div class="body"><p>이용자는 함께한 이용자를 차단할 수 있고, 차단한 이용자와는 다시 매칭되지 않습니다. 문제 행동은 1:1 문의로 신고할 수 있습니다.</p></div></details><details class="item" id="s11"><summary>제11조 외부 서비스와 상표<span class="chev"></span></summary><div class="body"><ol><li>서비스는 디스코드와 각 게임사의 API를 이용하지만, 이들 회사와 제휴하거나 이들의 보증을 받은 서비스가 아닙니다.</li><li>리그 오브 레전드, 전략적 팀 전투(TFT), 발로란트는 Riot Games, Inc.의, 오버워치는 Blizzard Entertainment, Inc.의, 배틀그라운드(PUBG)는 KRAFTON, Inc.의, 디스코드는 Discord Inc.의 상표입니다.</li><li>외부 서비스의 장애나 정책 변경 때문에 일부 기능이 바뀌거나 중단될 수 있습니다.</li></ol><div class="en">C'MON isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</div></div></details><details class="item" id="s12"><summary>제12조 개인정보 보호<span class="chev"></span></summary><div class="body"><p>운영자는 서비스에 꼭 필요한 최소한의 정보만 처리하며, 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 따릅니다.</p></div></details><details class="item" id="s13"><summary>제13조 책임의 제한<span class="chev"></span></summary><div class="body"><ol><li>서비스는 이용자끼리 만날 수 있게 돕는 도구입니다. 매칭 방이나 게임 안에서 이용자끼리 생긴 분쟁과 피해에 대해, 운영자는 고의 또는 중대한 과실이 없으면 책임지지 않습니다.</li><li>운영자는 천재지변이나 외부 서비스 장애처럼 운영자가 통제할 수 없는 사유로 생긴 손해에 대해 책임지지 않습니다.</li><li>티어 정보는 게임사 API나 이용자의 직접 선택에서 온 것이며, 운영자는 그 정확성을 보증하지 않습니다.</li></ol></div></details><details class="item" id="s14"><summary>제14조 손해배상<span class="chev"></span></summary><div class="body"><p>이용자가 이 약관을 위반해 운영자나 다른 이용자에게 손해를 입히면, 그 손해를 배상해야 합니다.</p></div></details><details class="item" id="s15"><summary>제15조 분쟁 해결과 준거법<span class="chev"></span></summary><div class="body"><ol><li>서비스 이용과 관련된 분쟁에는 대한민국 법을 적용합니다.</li><li>분쟁이 생기면 운영자와 이용자는 먼저 성실히 협의합니다. 협의로 해결되지 않아 소송이 제기되면 민사소송법에 따른 관할 법원에서 다룹니다.</li></ol></div></details><details class="item" id="s16"><summary>제16조 문의처<span class="chev"></span></summary><div class="body"><ul><li>운영자: 변현진</li><li>이메일: <a href="mailto:guest070410@gmail.com">guest070410@gmail.com</a></li><li>디스코드 1:1 문의: <a href="https://discord.gg/Rh8hmVnBut">discord.gg/Rh8hmVnBut</a></li></ul></div></details><details class="item" id="s17"><summary>부칙<span class="chev"></span></summary><div class="body"><p>이 약관은 정식 출시일부터 시행합니다.</p></div></details></div>
+
+<footer>
+  <a href="index.html">C'MON 홈</a><a href="privacy.html">개인정보처리방침</a><a href="https://discord.gg/Rh8hmVnBut">문의하기</a>
+  <p>운영자 변현진 · guest070410@gmail.com</p>
+  <p>C'MON isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</footer>
+</div>
+<script>
+const items=[...document.querySelectorAll('.item')];
+const btn=document.getElementById('toggle-all');
+btn.onclick=()=>{const open=!items.every(d=>d.open);items.forEach(d=>d.open=open);btn.textContent=open?'모두 접기':'모두 펼치기';};
+window.addEventListener('beforeprint',()=>{document.querySelectorAll('details').forEach(d=>d.open=true)});
+if(location.hash){const t=document.querySelector(location.hash);if(t&&t.tagName==='DETAILS'){t.open=true;t.scrollIntoView();}}
+</script>
+</body>
+</html>
